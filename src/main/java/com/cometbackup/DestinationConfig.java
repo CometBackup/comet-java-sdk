@@ -230,6 +230,11 @@ public class DestinationConfig {
 	@JsonProperty("RepoInitTimestamp")
 	public long RepoInitTimestamp;
 
+	//A hash of the Storage Vault's stored config file, recorded by the backup client. Used for verification during key
+	//rotation.
+	@JsonProperty("ConfigHash")
+	public String ConfigHash = "";
+
 	//Storage Vault quota
 	@JsonProperty("StorageLimitEnabled")
 	public boolean StorageLimitEnabled;
